@@ -1,0 +1,6 @@
+{
+  "name": "PantryPilot",
+  "description": "AI-powered weekly meal planner, zero-waste pantry tracker, and local supermarket price optimizer for families and roommates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
